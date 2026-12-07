@@ -1,0 +1,6 @@
+[submodule "dist-build"]
+	path = dist-build
+	url = git@github.com:yxyyyt0801/dist-build.git
+[submodule "dist-core"]
+	path = dist-core
+	url = git@github.com:yxyyyt0801/dist-core.git
