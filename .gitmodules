@@ -4,3 +4,6 @@
 [submodule "dist-core"]
 	path = dist-core
 	url = git@github.com:yxyyyt0801/dist-core.git
+[submodule "dist-example"]
+	path = dist-example
+	url = git@github.com:yxyyyt0801/dist-example.git
