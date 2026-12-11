@@ -7,3 +7,6 @@
 [submodule "dist-example"]
 	path = dist-example
 	url = git@github.com:yxyyyt0801/dist-example.git
+[submodule "dist-biz"]
+	path = dist-biz
+	url = git@github.com:yxyyyt0801/dist-biz.git
